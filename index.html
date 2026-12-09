@@ -176,6 +176,7 @@
   .fan__card--2 { --s: .14; --a0: 1deg; --a1: 0deg; --tx: 0%; z-index: 2; }
   .fan__card--3 { --s: .24; --a0: -1deg; --a1: 8deg; --tx: 30%; z-index: 1; }
   .fan__card--wrap { --k: 1; z-index: 4; transform-origin: 50% 50%; transform: translateY(calc((1 - var(--w)) * 14%)) scale(calc(.92 + .08 * var(--w))); opacity: var(--w); }
+  .fan__card--2 figcaption, .fan__card--3 figcaption { left: 44%; } /* слова правее, чтобы не прятались под соседней карточкой */
   .fan__card--wrap figcaption { opacity: var(--w); }
   .fan__legend { position: absolute; left: 0; right: 0; bottom: -1.6rem; text-align: center; font-size: var(--v-t-xs); color: var(--v-ink-soft); letter-spacing: var(--v-track-wide); text-transform: uppercase; }
   @media (max-width: 1100px) { .sb { column-gap: var(--v-6); } .sb__rep h3 { font-size: var(--v-t-xl); } }
@@ -230,7 +231,7 @@
   .kc__rep > div { position: absolute; left: 0; top: 0; max-width: 32rem; }
   .kc__rep h3 { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-xl); line-height: 1.12; letter-spacing: 0; margin-bottom: var(--v-3); text-wrap: balance; }
   .kc__rep p { color: var(--v-ink); opacity: .9; max-width: 42ch; text-wrap: pretty; }
-  .clock { position: relative; justify-self: start; align-self: center; margin: -16vh 0 0 -13vw; width: min(100%, 38vh, 360px); aspect-ratio: 1 / 1; border-radius: 50%;
+  .clock { position: relative; justify-self: start; align-self: center; margin: -16vh 0 0 calc(-13vw + min(19vh, 180px)); width: min(100%, 38vh, 360px); aspect-ratio: 1 / 1; border-radius: 50%;
     background: rgb(248 241 237 / .55); box-shadow: inset 0 0 0 2px var(--v-hair-strong), var(--v-e2); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
   .clock__tick { position: absolute; left: 50%; top: 4%; width: 2px; height: 5%; margin-left: -1px; background: var(--v-hair-strong); transform-origin: 50% 920%; transform: rotate(var(--deg)); }
   .clock__tick--big { background: var(--v-ink); height: 7%; transform-origin: 50% 657%; }
@@ -291,9 +292,10 @@
   .close__inner .v-display { margin-bottom: var(--v-5); }
   .close__inner .v-lede { max-width: 40ch; }
   .close__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
+  .close__inner > :first-child { margin-top: clamp(1.5rem, 4vh, 3rem); } /* левая колонка чуть ниже */
   .close__tel { font-family: var(--v-font-display); font-size: var(--v-t-xl); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; color: var(--v-ink); letter-spacing: .01em; }
-  .close__hint { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 44ch; }
-  .close__meta { display: grid; gap: var(--v-3); color: var(--v-ink-soft); padding-top: var(--v-2); align-self: end; }
+  .close__hint { margin-top: calc(var(--v-4) + 1em); font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 44ch; }
+  .close__meta { display: grid; gap: var(--v-3); color: var(--v-ink-soft); padding-top: var(--v-2); align-self: stretch; align-content: center; }
   .close__meta b { color: var(--v-ink); font-weight: 500; display: block; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; margin-bottom: .2em; }
   .foot { display: flex; justify-content: space-between; align-items: center; gap: var(--v-4) var(--v-6); padding: var(--v-5) var(--v-gutter); background: var(--v-ink); color: rgb(248 241 237 / .82); font-size: var(--v-t-xs); flex-wrap: wrap; }
   .foot a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
