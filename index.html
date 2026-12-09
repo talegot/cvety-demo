@@ -5,11 +5,11 @@
 <meta name="robots" content="noindex, nofollow" data-publish>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Гвоздика · букеты с доставкой к часу</title>
-<meta name="description" content="Букеты с доставкой к часу в Новосибирск: фото собранного букета перед отправкой, состав и цена финальные при заказе, свадебная флористика и цветы в офис.">
+<meta name="description" content="Букеты с доставкой к часу в {{город}}: фото собранного букета перед отправкой, состав и цена финальные при заказе, свадебная флористика и цветы в офис.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Гвоздика">
-<meta property="og:title" content="Букеты с доставкой по Новосибирск как на фото">
+<meta property="og:title" content="Букеты с доставкой по {{город}} как на фото">
 <meta property="og:description" content="Фото собранного букета перед отправкой: едет то, что на фото. Состав и цена финальные при подтверждении заказа, курьер в оговорённый интервал.">
 <meta property="og:url" content="{{адрес сайта}}">
 <meta property="og:image" content="{{адрес сайта}}/assets/og.jpg">
@@ -24,7 +24,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%232f6b4d%27/%3E%3Cpath d=%27M16 26c0-8 3-13 10-16-1 8-4 13-10 16z%27 fill=%27%23f8f1ed%27/%3E%3Cpath d=%27M16 26c0-6-2-10-7-12 1 6 3 10 7 12z%27 fill=%27%23f8f1ed%27 opacity=%27.6%27/%3E%3C/svg%3E">
 <link rel="stylesheet" href="vibe.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Florist","name":"Гвоздика","description":"Букеты с доставкой к часу: фото собранного букета перед отправкой, состав и цена финальные при заказе, свадебная флористика, цветы в офис.","url":"{{адрес сайта}}","image":"{{адрес сайта}}/assets/og.jpg","telephone":"{{телефон}}","openingHours":"{{часы}}","areaServed":"Новосибирск","address":{"@type":"PostalAddress","streetAddress":"{{адрес}}","addressLocality":"Новосибирск","addressCountry":"RU"}}
+{"@context":"https://schema.org","@type":"Florist","name":"Гвоздика","description":"Букеты с доставкой к часу: фото собранного букета перед отправкой, состав и цена финальные при заказе, свадебная флористика, цветы в офис.","url":"{{адрес сайта}}","image":"{{адрес сайта}}/assets/og.jpg","telephone":"{{телефон}}","openingHours":"{{часы}}","areaServed":"{{город}}","address":{"@type":"PostalAddress","streetAddress":"{{адрес}}","addressLocality":"{{город}}","addressCountry":"RU"}}
 </script>
 <style>
   /* ---- тема: шесть цветов, два шрифта (палитра А «пудра + лес», светлая) ---- */
@@ -359,7 +359,7 @@
 
         <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 0.86 0 0.12">
           <span class="v-label hero__label">Цветочная мастерская · фото перед отправкой</span>
-          <h1 class="v-display v-display--xl" data-v-kinetic="lines">Букеты с доставкой по Новосибирск как на фото</h1>
+          <h1 class="v-display v-display--xl" data-v-kinetic="lines">Букеты с доставкой по {{город}} как на фото</h1>
           <p class="v-lede">Фото именно вашего букета в чат за час до выезда, замена цветов только с вашего согласия, доставка к оговорённому часу.</p>
           <div class="hero__cta">
             <a class="v-btn" href="{{ссылка-записи}}" rel="noopener">Заказать букет</a>
@@ -550,13 +550,13 @@
           <div class="close__meta" data-v-in data-v-stagger="60">
             <span><b>Принимаем заказы</b>{{часы}}</span>
             <span><b>Доставка</b>интервал {{интервал-доставки}} · {{зона-доставки}}</span>
-            <span data-slot-optional><b>Мастерская и самовывоз</b>{{адрес}}, Новосибирск</span>
+            <span data-slot-optional><b>Мастерская и самовывоз</b>{{адрес}}, {{город}}</span>
           </div>
         </div>
       </div>
       <footer class="foot">
-        <span>Гвоздика · Новосибирск</span>
-        <span data-slot-optional>Татевле · ИНН {{ИНН}}</span>
+        <span>Гвоздика · {{город}}</span>
+        <span data-slot-optional>{{юрлицо}} · ИНН {{ИНН}}</span>
         <span><a href="{{ссылка-политики}}">Политика обработки персональных данных</a></span>
         <span class="foot__more">Букеты с доставкой к часу, свадебная флористика, цветы в офис</span>
       </footer>
